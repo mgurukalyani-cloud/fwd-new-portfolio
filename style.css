@@ -1,0 +1,21 @@
+p,li{
+    font-size: 25px;
+}
+h2{
+    font-size: 32px;
+}
+.body-background{
+    background-image: url("https://i.pinimg.com/736x/c5/44/56/c5445662b9b7d991c179f3639fd707e8.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: Roboto;
+    color:aliceblue;
+}
+.nav-bar{
+    background-color:aliceblue;
+    width: fit-content;
+    padding: 25px;
+    border-radius: 35px;
+    font-size: 25px;
+    font-weight: bold;
+}

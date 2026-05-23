@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #7b7fdc, #7a5fc1);
+    text-align: center;
+}
+
+/* Header */
+.header {
+    background-color: rgba(255, 255, 255, 0.15);
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.header h1 {
+    color: white;
+    margin: 0;
+}
+
+/* Main grid container */
+.main {
+    width: 80%;
+    margin: auto;
+    display: grid; /* ✅ grid used */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+/* Cards */
+.card {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.card h2 {
+    color: white;
+}
+
+.card p {
+    color: #f0f0f0;
+}
+
+/* Button */
+.btn {
+    margin-top: 15px;
+    padding: 10px 22px;
+    background-color: #ff6fae;
+    color: white;
+    text-decoration: none; /* no underline */
+    border-radius: 20px;
+    font-size: 14px;
+}
